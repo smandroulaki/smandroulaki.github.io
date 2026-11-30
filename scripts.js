@@ -76,8 +76,9 @@
     ],
     ["#FF0090", "Bold Magenda", "My real highlights. Great taste."],
     ["#0012da", "Electric blue", "Looks like I'm about to turn into a Smurf."],
-    ["#3ee6b0", "Mint compile", "Build passed. Hair passed too."],
+    ["#50fa7b", "Green compile", "Build passed. Hair passed too."],
     ["#f1c40e", "Banana yellow", "Bold. Bright. A little overconfident."],
+
     ["#9b5cff", "Purple hex", "#9b5cff looks good in any theme."],
     ["#ff6a1a", "Flame orange", "Hot take: this suits me."],
     ["#f2efe6", "Platinum", "Fresh out of the staging environment."],

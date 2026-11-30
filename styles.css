@@ -331,6 +331,9 @@ h2 {
   line-height: 1.05;
   margin: 0 0 8px;
 }
+.card a {
+  text-decoration: none;
+}
 .card p {
   margin: 0;
 }
